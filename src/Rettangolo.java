@@ -27,7 +27,7 @@ public class Rettangolo {
 	
 	public void calcolaPerimetro() {
 		float perimetro=base*2+altezza*2;
-		System.out.println("il perimetro e': "+perimetro);
+		System.out.println("Il perimetro e': "+perimetro);
 	}
 	
 	public void calcolaDiagonale() {

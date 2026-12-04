@@ -18,7 +18,7 @@ public class Main {
                     double h = InputUtility.leggiDouble("Inserisci l'altezza: ");
                     double p = InputUtility.leggiDouble("Inserisci la profondità: ");
                     Parallelepipedo par = new Parallelepipedo(b, h, p);
-                    System.out.println("Superficie: " + par.calcolaArea()+"\nProf");
+                    System.out.println("Superficie: " + par.calcolaArea());
                     break;
                 case 0:
                     System.out.println("Programma terminato.");
